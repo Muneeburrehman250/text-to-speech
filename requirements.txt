@@ -1,0 +1,4 @@
+streamlit
+gTTS
+pyttsx3
+pydub
